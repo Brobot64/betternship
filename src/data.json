@@ -1,0 +1,22 @@
+[
+  { "id": 1, "amount": 500, "description": "Payment for invoice #123", "date": "2025-12-23" },
+  { "id": 2, "amount": 1200, "description": "Subscription fee", "date": "2025-12-22" },
+  { "id": 3, "amount": 750, "description": "Consulting services", "date": "2025-12-21" },
+  { "id": 4, "amount": 300, "description": "Refund for order #456", "date": "2025-12-20" },
+  { "id": 5, "amount": 950, "description": "Monthly maintenance", "date": "2025-12-19" },
+  { "id": 6, "amount": 1400, "description": "Software license", "date": "2025-12-18" },
+  { "id": 7, "amount": 600, "description": "Payment for invoice #789", "date": "2025-12-17" },
+  { "id": 8, "amount": 1100, "description": "Annual membership", "date": "2025-12-16" },
+  { "id": 9, "amount": 850, "description": "Training workshop", "date": "2025-12-15" },
+  { "id": 10, "amount": 400, "description": "Service charge", "date": "2025-12-14" },
+  { "id": 11, "amount": 1300, "description": "Equipment rental", "date": "2025-12-13" },
+  { "id": 12, "amount": 550, "description": "Payment for invoice #101", "date": "2025-12-12" },
+  { "id": 13, "amount": 1050, "description": "Quarterly fee", "date": "2025-12-11" },
+  { "id": 14, "amount": 700, "description": "Advertising campaign", "date": "2025-12-10" },
+  { "id": 15, "amount": 900, "description": "Support services", "date": "2025-12-09" },
+  { "id": 16, "amount": 1250, "description": "Product purchase", "date": "2025-12-08" },
+  { "id": 17, "amount": 650, "description": "Payment for invoice #202", "date": "2025-12-07" },
+  { "id": 18, "amount": 1150, "description": "Event sponsorship", "date": "2025-12-06" },
+  { "id": 19, "amount": 800, "description": "Data processing", "date": "2025-12-05" },
+  { "id": 20, "amount": 1350, "description": "Custom development", "date": "2025-12-04" }
+]
